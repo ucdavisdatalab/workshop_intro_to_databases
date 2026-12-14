@@ -32,34 +32,26 @@ forms.
 
 ### 1. Data Structure {.unnumbered}
 
-<center>
-![](/images/questions.png)
+![](/images/questions.png){fig-align="center"}
 
 -------------------------------------------------------------------------------
 
-![](/images/structure.png)
-</center>
+![](/images/structure.png){fig-align="center"}
 
 ### 2. Data Interaction {.unnumbered}
 
 
-<center>
-![](/images/interaction.png)
-</center>
+![](/images/interaction.png){fig-align="center"}
 
 ### 3. Data Management {.unnumbered}
 
 
-<center>
-![](/images/management.png)
-</center>
+![](/images/management.png){fig-align="center"}
 
 ### 4. Computing Resources {.unnumbered}
 
 
-<center>
-![](/images/cr.png)
-</center>
+![](/images/cr.png){fig-align="center"}
 
 ## Additional Resources
 

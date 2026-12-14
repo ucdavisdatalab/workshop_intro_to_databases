@@ -9,9 +9,8 @@ data, (3) your data management needs, and (4) the computing resources you have
 access to.
 
 
-*Figure 2.1. Diagram outlining four factors to consider when choosing a data
-store.*
-![](/images/data_store_factors.png){width="80%" fig-align="center"}
+![Diagram outlining four factors to consider when choosing a data
+store.](/images/data_store_factors.png){#fig-factors width="80%" fig-align="center"}
 
 
 ## Data Structure

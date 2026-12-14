@@ -40,10 +40,8 @@ Regardless of your data's structure you have two general options for how to
 store your data digitally: in flat files using a GUI or in a database.
 
 
-*Figure 4.1: A tree diagram enumerating different ways of managing your data,*
-*in part based on the data structure.*
-
-![](/images/data_stores.png){width="80%"}
+![A tree diagram enumerating different ways of managing your data,
+in part based on the data structure.](/images/data_stores.png){#fig-data-stores width="80%" fig-align="center"}
 
 Probably the most common type of data store is a flat file. A **flat file** is
 stand alone file on your computer that is not linked to data elsewhere. You can
@@ -160,8 +158,9 @@ information about the actors that starred in the series and the movies in which
 they appeared.
 
 ```{r}
+#| label: tbl-die-hard
+#| tbl-cap: "Information from IMDB about the Die Hard movie franchise and the people who acted in those films."
 #| echo: false
-# class.output="scroll-300",
 
 library(data.table)
 library(kableExtra)
@@ -172,13 +171,10 @@ setnames(dh, names(dh),
            'runtime', 'genres', 'rating', 'votes', 'name', 'birth',
             'death', 'role', 'characters'))
 
-dh_cap = paste("Information from IMDB about the Die Hard movie franchise and",
-               "the people who acted in those films.")
-
 dh = dh[,.(title_id, person_id, title, name, characters, premiered,
            runtime, genres, rating, votes, birth, death, role)]
 
-kbl(dh, caption=dh_cap) |>
+kbl(dh) |>
   scroll_box(width = "100%", height = "400px")
 
 ```
@@ -276,10 +272,8 @@ Connector lines link primary/foreign key pairs. These lines specify which
 tables can be combined, and which keys should be used to combine them. The
 connector lines also specify what type of relationship between the two tables.
 
-*Figure 4.2. A partial Entity Relationship Diagram for the IMDB non-commercial
-database [@imdb; @sql_imdb].*
-
-![](/images/imdb_ERD.png)
+![A partial Entity Relationship Diagram for the IMDB non-commercial
+database [@imdb; @sql_imdb].](/images/imdb_ERD.png){#fig-imdb-erd}
 
 The first type of relationship is a one-to-one relationship. Two tables are
 one-to-one when one observation in table A only corresponds to one observation
@@ -385,16 +379,15 @@ research before making a decision.
 -------------------------------------------------------------------------------
 
 ```{r}
+#| label: tbl-sql
+#| tbl-cap: "A comparison of some of the more common software implementations of SQL databases."
 #| echo: false
 
 sql = read.csv('data/sql_software.csv')
 
-sql_cap = paste("A comparison of some of the more common software",
-                "implementations of SQL databases.")
-
 sql_cols = c("Software", "Support", "Cost", "License", "Spatial Data")
 
-kbl(sql, col.names=sql_cols, caption=sql_cap)
+kbl(sql, col.names=sql_cols)
 
 ```
 
@@ -484,17 +477,16 @@ support of spatial data. However, that support is limited to vector data and
 the functionality available varies fairly widely.
 
 ```{r}
+#| label: tbl-nosql
+#| tbl-cap: "A comparison of some of the more common software implementations of NoSQL databases."
 #| echo: false
 
 nosql = read.csv('data/nosql_software.csv')
 
-nosql_cap = paste("A comparison of some of the more common software",
-                "implementations of NoSQL databases.")
-
 nosql_cols = c("Software", "Data Structure", "Query Functionality",
                "Transactions", "Cost", "Spatial Data")
 
-kbl(nosql, col.names=nosql_cols, caption=nosql_cap)
+kbl(nosql, col.names=nosql_cols)
 
 
 ```

@@ -44,6 +44,8 @@ format:
   html:
     theme: cosmo
     toc: true
+    fig-cap-location: top
+    tbl-cap-location: top
     include-in-header:
       - text: |
           <style>

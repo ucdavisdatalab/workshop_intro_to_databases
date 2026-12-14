@@ -140,14 +140,13 @@ of cylinders in the engine.
 -------------------------------------------------------------------------------
 
 ```{r}
+#| label: tbl-mpg
+#| tbl-cap: "A subset of the `mtcars` data set, containing information about 32 cars from the 1974 *Motor Trend* Magazine."
 #| echo: false
 
 library(kableExtra)
 
-mpg_cap = paste("A subset of the `mtcars` data set, containing information",
-                "about 32 cars from the 1974 *Motor Trend* Magazine.")
-
-kbl(mpg, caption = mpg_cap)
+kbl(mpg)
 
 ```
 
@@ -192,10 +191,8 @@ viewing tree structured data on a computer, it often looks very "nested", like
 sections and subsections of a document. In fact, tree data is sometimes
 referred to as document structured data because of this.
 
-*Figure 3.1. A generic example of tree structured data. Intersections are
-labeled as nodes and the nodes are connected with edges.*
-
-<center>![](/images/tree_data.png){width="50%"}</center>
+![A generic example of tree structured data. Intersections are
+labeled as nodes and the nodes are connected with edges.](/images/tree_data.png){#fig-tree width="50%" fig-align="center"}
 
 In general, tree data facilitates asking questions about particular subsets of
 the data. For example, you might want to know how closely two entities are
@@ -211,10 +208,8 @@ generation, and who was the last member of the dynasty (James I of England).
 Questions like what was the average age at death for the Tudors would be harder
 to answer.
 
-*Figure 2.2. Family tree of the principal members of the house of Tudor in
-England. Red indicates monarch of England. Blue indicates monarch of Scotland.*
-
-![](/images/House_of_Tudor.png)
+![Family tree of the principal members of the house of Tudor in
+England. Red indicates monarch of England. Blue indicates monarch of Scotland.](/images/House_of_Tudor.png){#fig-tudor}
 
 We can also represent the car fuel efficiency data with a tree data structure.
 This makes it much harder to answer some of the questions mentioned in the
@@ -223,9 +218,8 @@ see which car manufacturer produced the greatest number of models in 1973-74
 and how many different models came out of Japan during that time period.
 
 
-*Figure 3.3. A tree representation of the subset of the `mtcars` data set
-displayed in Table 3.1.*
-![](/images/mpg_tree_data.png)
+![A tree representation of the subset of the `mtcars` data set
+displayed in @tbl-mpg.](/images/mpg_tree_data.png){#fig-mpg-tree}
 
 #### Example Research Questions {.unnumbered}
 
@@ -250,13 +244,9 @@ or root node, and there is no implicit hierarchy or nesting. Additionally, the
 relationships between the vertices can be directional, and that direction does
 not have to be consistent throughout the graph.
 
-*Figure 3.4. Two examples of generic graph data, one a directed graph and one
+![Two examples of generic graph data, one a directed graph and one
 and undirected graph. The directed graph has arrows connecting the nodes, while
-the undirected graph simply has lines.*
-
-<center>
-![](/images/graph_data.png){width="75%"}
-</center>
+the undirected graph simply has lines.](/images/graph_data.png){#fig-graph width="75%" fig-align="center"}
 
 
 Graph structured data tends to be more common in the social sciences and
@@ -266,11 +256,9 @@ to the graph structure. In the digital world, we can use graphs to map out the
 link connections between Wikipedia pages, as seen below with Abraham Lincoln
 [@wqs].
 
-*Figure 3.5. A graph of relationships between Abraham Lincoln's Wikipedia page
+![A graph of relationships between Abraham Lincoln's Wikipedia page
 and other pages linked to it. Each linkage contains a label describing the
-relationship between the two pages*
-
-![](/images/abraham_lincoln.png)
+relationship between the two pages.](/images/abraham_lincoln.png){#fig-lincoln}
 
 Graphs make it easy to ask questions about connectivity. For example we might
 want to know how many flight connections we will need to make between Honolulu,
@@ -316,11 +304,8 @@ linked to Davis in the "Hometown" group, indicating she is from Davis. She
 is also linked to Cell Biology in the "Majors" group and Club de Español and
 PreMed Mentorship in the "Clubs" group.
 
-*Figure 3.6. A relational diagram of characteristics of fictional first year
-students at UC Davis.*
-
-![](/images/student_characteristics.png){width="140%"}
-</center>
+![A relational diagram of characteristics of fictional first year
+students at UC Davis.](/images/student_characteristics.png){#fig-students}
 
 This data structure has some similarities to graph and tree data. Both tree data
 and relational data share some level of nestedness in their data structure.
@@ -330,7 +315,7 @@ linked to entities in other groups in a non-hierarchical way. Like in graph
 data, relationship connections link entities in relational data. However, those
 entities are also nested in groups, something that isn't captured in graph data.
 Additionally, neither graph nor tree data allows entities to appear multiple
-times in a data set. However, that is exactly what you see in Figure 3.6. Alice
+times in a data set. However, that is exactly what you see in @fig-students. Alice
 and Casey are members of both the "Students" group and the "Club Leadership"
 group. This helps capture the multifaceted-ness of some entities, like people!
 
@@ -342,10 +327,8 @@ relational structure. Specifically, the relational structure does not handle
 numeric data well. Because of this, researchers often combine relational data
 with other data structures in practice.
 
-*Figure 3.7. A relational representation of the subset of the `mtcars` data set
-displayed in Table 3.1.*
-
-<center>![](/images/mpg_relate_data.png){width="100%"}</center>
+![A relational representation of the subset of the `mtcars` data set
+displayed in @tbl-mpg.](/images/mpg_relate_data.png){#fig-mpg-relate fig-align="center"}
 
 
 #### Example Research Questions {.unnumbered}
