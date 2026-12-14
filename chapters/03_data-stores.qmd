@@ -341,7 +341,7 @@ If the transaction is successful, the entire database is updated and any future
 transaction will work off the new data. If the transaction fails, nothing is
 updated and the data stays as is for the next transaction in line.
 
-### RDBMS Decision Factors
+### RDBMS Decision Factors {.unnumbered}
 
 1. **Structure:** tabular, relational
 
