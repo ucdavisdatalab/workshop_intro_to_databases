@@ -194,7 +194,7 @@ Finally, most spreadsheet applications make it difficult to work with multiple
 people on a single data set. Generally, GUIs only allow one person to edit a
 file at a time, and setting user permissions is cumbersome. They also make it
 easy to collect many versions of a given data set. So unless you are diligent
-about naming, you may end up with people working on different different versions
+about naming, you may end up with people working on different versions
 of your data. Google Sheets offers shared access and some version control, but
 still fails to deliver on storage capacity, and data integrity.
 
@@ -266,7 +266,7 @@ particular on campus eatery.
 
 ### Entity Relationship Diagrams {.unnumbered}
 
-An Entity Relationship Diagram (ERD) provides a visual summary of of the
+An Entity Relationship Diagram (ERD) provides a visual summary of the
 information in a database without needing to interact with it. ERDs are a
 standardized way to depict the structure of a relational database. Each box in
 the diagram represents a table, with the table title at the top and the column
@@ -323,7 +323,7 @@ second.
 
 The SQL query used to extract the Die Hard data is also reproducible. If I want
 to collaborate with a colleague on my analysis of Die Hard, I don't have to
-send the data set to my collaborator. Instead I can provide them access to to
+send the data set to my collaborator. Instead I can provide them access to
 the IMDB database and my SQL query. If I find problems in the data at a later
 time, I don't need to send a whole new data set, which could introduce
 confusion about which data to use. All I need to do is update the database, and
@@ -436,7 +436,7 @@ thousand transactions per day, a NoSQL database can run millions of transactions
 a day.
 
 This lack of data joins also means NoSQL databases can also store data in
-in many different locations without having it affect the database's response
+many different locations without having it affect the database's response
 time. This means a single NoSQL database could run on just as easily multiple
 on multiple machines as one machine. The practical implication of this is that
 adding more storage space or processing power is much easier. You can add an
@@ -477,7 +477,7 @@ with NoSQL databases.
 ### Example Software {.unnumbered}
 
 Not every NoSQL database supports every data structure. Some support multiple
-structures while others specialize in one. They generally also low cost to
+structures while others specialize in one. They are generally also low cost to
 implement, though you can always pay for additional features and support.
 Similar to RDBMSs, all the most common NoSQL database software provides some
 support of spatial data. However, that support is limited to vector data and

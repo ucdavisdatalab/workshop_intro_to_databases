@@ -5,7 +5,7 @@ question from that project. Alternatively, select from one of the three projects
 below.
 
 What data structure and data store combination would be the best option for
-storing your data? What would be a good second option? What option would a
+storing your data? What would be a good second option? What option would be
 a bad option? Explain your reasoning in each case.
 
 -------------------------------------------------------------------------------
@@ -28,6 +28,6 @@ project.
 **Research Question 3:** You are investigating how the meaning of the word
 footprint has expanded with the advent of the environmental movement and the
 internet. You are text mining the most prominent journals over the past 50 years
-to see how the context in authors use the world "footprint" has changed in that
+to see how the context in which authors use the word "footprint" has changed in that
 time. You are working with several collaborators to curate the list of journals
 and compile the data.

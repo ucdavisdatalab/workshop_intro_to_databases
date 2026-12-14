@@ -192,7 +192,7 @@ viewing tree structured data on a computer, it often looks very "nested", like
 sections and subsections of a document. In fact, tree data is sometimes
 referred to as document structured data because of this.
 
-*Figure 3.1. An generic example of tree structured data. Intersections are
+*Figure 3.1. A generic example of tree structured data. Intersections are
 labeled as nodes and the nodes are connected with edges.*
 
 <center>![](/images/tree_data.png){width="50%"}</center>
@@ -205,7 +205,7 @@ observations that fall under a particular subtree.
 Family trees are a common example of tree structured data. In family trees, the
 nodes represent people in the family. Horizontal lines represent marriages or
 couplings, and vertical lines represent a connection to offspring. In the
-family tree of the Tutor Dynasty in England below [@tudor], it is easy to determine
+family tree of the Tudor Dynasty in England below [@tudor], it is easy to determine
 things like who had the most wives (Henry VIII), which people shared a
 generation, and who was the last member of the dynasty (James I of England).
 Questions like what was the average age at death for the Tudors would be harder
@@ -336,7 +336,7 @@ group. This helps capture the multifaceted-ness of some entities, like people!
 
 Like we did in the Tree Data section, we can structure the `mtcars` fuel
 efficiency data set in a relational diagram. This doesn't give us much more
-more information than we had with previous structures. In fact, there is a lot
+information than we had with previous structures. In fact, there is a lot
 of information we had to leave out because it couldn't be captured in the
 relational structure. Specifically, the relational structure does not handle
 numeric data well. Because of this, researchers often combine relational data
