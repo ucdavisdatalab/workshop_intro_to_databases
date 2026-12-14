@@ -1,19 +1,47 @@
-# General
-.DS_Store
-.AppleDouble
-.LSOverride
-#.RData
-.Rhistory
+# Project-specific
+_build/*
+_freeze/
 
-#data 
+# Slides (built separately from the reader)
 *.db
 *.xcf
-img/slides/*
+images/slides/*
 *slides.html
 _extensions/*
 database_slides_files/
-docs/_main_files/
 database_slides.pdf
+
+
+# Data science software files --------------------
+
+# Pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.ipynb_checkpoints
+
+# R
+*.rds
+.RData
+.Rhistory
+
+# Quarto/Bookdown files
+_main.rds
+docs/*.md
+.Rproj.user
+/.quarto/
+**/*.quarto_ipynb
+
+
+# Operating system files --------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
 
 # Thumbnails
 ._*
@@ -33,10 +61,3 @@ database_slides.pdf
 Network Trash Folder
 Temporary Items
 .apdisk
-
-# Bookdown intermediate files
-docs/*.md
-.Rproj.user
-_main.rds
-_bookdown_files/
-
