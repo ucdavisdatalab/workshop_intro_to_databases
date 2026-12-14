@@ -40,10 +40,10 @@ Regardless of your data's structure you have two general options for how to
 store your data digitally: in flat files using a GUI or in a database.
 
 
-*Figure 4.1: A tree diagram enumerating different ways of managing your data,* 
+*Figure 4.1: A tree diagram enumerating different ways of managing your data,*
 *in part based on the data structure.*
 
-![](img/data_stores.png){width="80%"}
+![](/images/data_stores.png){width="80%"}
 
 Probably the most common type of data store is a flat file. A **flat file** is
 stand alone file on your computer that is not linked to data elsewhere. You can
@@ -70,37 +70,37 @@ GUI.
 1.  **Structure** - Databases can store data with structures ranging from low
     to high complexity.
 
-2.  **Interaction** - Database queries make data interaction and formatting 
-    reproducible. If you use the same query on the same database, you will 
+2.  **Interaction** - Database queries make data interaction and formatting
+    reproducible. If you use the same query on the same database, you will
     get the same result.
-    
-3.  **Management** - Databases allow multiple people to interact with data 
-    at the same time without locking people out or introducing conflicts. They 
-    also provide fine-grained controls on who can access, modify, and delete 
+
+3.  **Management** - Databases allow multiple people to interact with data
+    at the same time without locking people out or introducing conflicts. They
+    also provide fine-grained controls on who can access, modify, and delete
     data.
 
 4.  **Computing Resources** - Many GUIs have fairly restrictive size limits on
-    how big a file can be. Databases do not generally have these 
+    how big a file can be. Databases do not generally have these
     restrictions, or if they do, the size limit is much higher.
 
 Databases can also formalize some processes that should be done on flat files
 but often are not. The first of these is version control. When working with data
 it is vitally important to define which version of the data is the correct and
 up to date. This is particularly important when multiple people have the data
-stored locally on their computers. Databases provide a definitive version of the 
-data that users can access remotely. This ensures that everyone working on a 
+stored locally on their computers. Databases provide a definitive version of the
+data that users can access remotely. This ensures that everyone working on a
 project uses the same data.
 
 The second is administration. Because databases can set controls over who has
 access to what, you can control who has the ability to add data to and modify
-the database. You also need to designate someone to be in charge of fixing 
+the database. You also need to designate someone to be in charge of fixing
 things if something in the database breaks. This is also true for flat files but
 because everyone has the same access it is often not clear whose job it is.
 
 Some databases also provide tools to prevent mistakes and maintain data
 integrity. This includes restricting data to specific data types or specific
 sets of values. This means if you type a "w" instead of a "2", the database will
-tell you to check your data and try again. 
+tell you to check your data and try again.
 
 If you are running into any of the following issues, a database may be the
 solution to your problems.
@@ -159,7 +159,8 @@ have data on the Die Hard movie franchise [@imdb]. Specifically, we have
 information about the actors that starred in the series and the movies in which
 they appeared.
 
-```{r, echo=FALSE}
+```{r}
+#| echo: false
 # class.output="scroll-300",
 
 library(data.table)
@@ -167,7 +168,7 @@ library(kableExtra)
 
 dh = fread('data/die_hard.csv', header=FALSE)
 setnames(dh, names(dh),
-         c('title_id', 'person_id', 'title', 'premiered', 
+         c('title_id', 'person_id', 'title', 'premiered',
            'runtime', 'genres', 'rating', 'votes', 'name', 'birth',
             'death', 'role', 'characters'))
 
@@ -197,7 +198,7 @@ about naming, you may end up with people working on different different versions
 of your data. Google Sheets offers shared access and some version control, but
 still fails to deliver on storage capacity, and data integrity.
 
-### Spreadsheet Software Decision Factors {-}
+### Spreadsheet Software Decision Factors {.unnumbered}
 
 1.  **Structure:** tabular
 2.  **Interaction:**
@@ -212,7 +213,7 @@ still fails to deliver on storage capacity, and data integrity.
     - GUI limits data size
     - Lots of data duplication makes data larger
 
-### Examples {-}
+### Examples {.unnumbered}
 
 -   Microsoft Excel
 -   Google Sheets
@@ -226,7 +227,7 @@ still fails to deliver on storage capacity, and data integrity.
 Relational Database Management Systems (RDBMSs), or relational databases, are
 one type of database. When people use the word "database", nine times out of
 ten they are referring to a relational database. Like spreadsheets, RDBMSs
-impose a tabular structure on the data they contain. A basic RMDBS is a 
+impose a tabular structure on the data they contain. A basic RMDBS is a
 collection of tables connected by shared columns called keys. However, they can
 be more complex.
 
@@ -244,7 +245,7 @@ To learn about using SQL in practice, check out DataLab's Intro to SQL
 and Spatial SQL ([reader](https://ucdavisdatalab.github.io/Spatial_SQL/),
 workshop) resources.
 
-### Relationship keys {-}
+### Relationship keys {.unnumbered}
 
 A relationship key is a column or pair of columns that links two tables. One
 example of a relationship key you may use is a student or employee ID number.
@@ -263,7 +264,7 @@ of the students at the university with some basic information about them. It
 would be a foreign key in a table that lists all food and beverage sales at a
 particular on campus eatery.
 
-### Entity Relationship Diagrams {-}
+### Entity Relationship Diagrams {.unnumbered}
 
 An Entity Relationship Diagram (ERD) provides a visual summary of of the
 information in a database without needing to interact with it. ERDs are a
@@ -278,7 +279,7 @@ connector lines also specify what type of relationship between the two tables.
 *Figure 4.2. A partial Entity Relationship Diagram for the IMDB non-commercial
 database [@imdb; @sql_imdb].*
 
-![](img/imdb_ERD.png)
+![](/images/imdb_ERD.png)
 
 The first type of relationship is a one-to-one relationship. Two tables are
 one-to-one when one observation in table A only corresponds to one observation
@@ -293,7 +294,7 @@ correspond to multiple rows in table A. The classic example of this is cities
 and zip codes. Many cities contain more than one zip code, but some zip codes
 also span multiple cities.
 
-### Why Use Relational Databases? {-}
+### Why Use Relational Databases? {.unnumbered}
 
 There are four primary reasons to use a RDBMS as a data store:
 
@@ -350,7 +351,7 @@ updated and the data stays as is for the next transaction in line.
 
 1. **Structure:** tabular, relational
 
-2. **Interaction:** 
+2. **Interaction:**
 
     - SQL (Structured Query Language)
     - Data manipulation is easy and reproducible
@@ -368,7 +369,7 @@ updated and the data stays as is for the next transaction in line.
     - Thousands of transactions per day
 
 
-### RDBMS Software {-}
+### RDBMS Software {.unnumbered}
 
 Because of relational databases' widespread utility, there are many software
 options to choose from when creating a database. While all of them work off the
@@ -383,7 +384,8 @@ research before making a decision.
 
 -------------------------------------------------------------------------------
 
-```{r, echo=FALSE}
+```{r}
+#| echo: false
 
 sql = read.csv('data/sql_software.csv')
 
@@ -392,7 +394,7 @@ sql_cap = paste("A comparison of some of the more common software",
 
 sql_cols = c("Software", "Support", "Cost", "License", "Spatial Data")
 
-kbl(sql, col.names=sql_cols, caption=sql_cap) 
+kbl(sql, col.names=sql_cols, caption=sql_cap)
 
 ```
 
@@ -414,10 +416,10 @@ databases can contain data from multiple structures, including
 This makes NoSQL databases are much better at storing tree and graph data, as
 those data structures do not fit well into relational tables. Like RDBMSs,
 NoSQL users interact with their database via a query language. However, the exact
-one depends on the database software. This is in part because different data 
+one depends on the database software. This is in part because different data
 structures lend themselves to different types of operations.
 
-### Why Use NoSQL Databases? {-}
+### Why Use NoSQL Databases? {.unnumbered}
 
 1.  Compatible with multiple, non-tabular, data structures
 
@@ -435,10 +437,10 @@ a day.
 
 This lack of data joins also means NoSQL databases can also store data in
 in many different locations without having it affect the database's response
-time. This means a single NoSQL database could run on just as easily multiple 
+time. This means a single NoSQL database could run on just as easily multiple
 on multiple machines as one machine. The practical implication of this is that
 adding more storage space or processing power is much easier. You can add an
-additional computer instead of needing to upgrade the one you already have. 
+additional computer instead of needing to upgrade the one you already have.
 
 One common use case for NoSQL databases is for social network sites like
 Facebook and Twitter/X. Social media contains a lot of text data that does not
@@ -451,11 +453,11 @@ with NoSQL databases.
 
 <!-- companies may switch to nosql as their computing needs grow -->
 
-### NoSQL Decision Factors {-}
+### NoSQL Decision Factors {.unnumbered}
 
 1. **Structure:** documents, trees, graphs, key-value pairs, wide column tables
 
-2. **Interaction:** 
+2. **Interaction:**
 
     - Via various query languages
     - Data manipulation is easy and reproducible
@@ -472,7 +474,7 @@ with NoSQL databases.
     - Requires some specialized setup
     - Millions of transactions per day
 
-### Example Software {-}
+### Example Software {.unnumbered}
 
 Not every NoSQL database supports every data structure. Some support multiple
 structures while others specialize in one. They generally also low cost to
@@ -481,7 +483,8 @@ Similar to RDBMSs, all the most common NoSQL database software provides some
 support of spatial data. However, that support is limited to vector data and
 the functionality available varies fairly widely.
 
-```{r, echo=FALSE}
+```{r}
+#| echo: false
 
 nosql = read.csv('data/nosql_software.csv')
 
@@ -491,7 +494,7 @@ nosql_cap = paste("A comparison of some of the more common software",
 nosql_cols = c("Software", "Data Structure", "Query Functionality",
                "Transactions", "Cost", "Spatial Data")
 
-kbl(nosql, col.names=nosql_cols, caption=nosql_cap) 
+kbl(nosql, col.names=nosql_cols, caption=nosql_cap)
 
 
 ```

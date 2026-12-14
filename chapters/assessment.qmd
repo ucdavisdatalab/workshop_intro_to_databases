@@ -2,10 +2,10 @@
 
 Describe a project you are working on and specify a particular research
 question from that project. Alternatively, select from one of the three projects
-below. 
+below.
 
-What data structure and data store combination would be the best option for 
-storing your data? What would be a good second option? What option would a 
+What data structure and data store combination would be the best option for
+storing your data? What would be a good second option? What option would a
 a bad option? Explain your reasoning in each case.
 
 -------------------------------------------------------------------------------

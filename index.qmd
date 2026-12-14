@@ -1,19 +1,4 @@
----
-title:  An Overview of Databases and Data Storage
-author: [Elise Hellwig]
-date: "`r Sys.Date()`"
-
-github-repo: ucdavisdatalab/workshop_intro_to_databases
-url: "https://ucdavisdatalab.github.io/workshop_intro_to_databases/"
-
-lang: en-us
-
-site: "bookdown::bookdown_site"
-knit: "bookdown::render_book"
-bibliography: data/references.bib  
----
-
-# Workshop Description 
+# Workshop Description {.unnumbered}
 
 This workshop provides a broad overview of the various technologies for storing
 and organizing different collections of data. We will discuss how data structure
@@ -24,21 +9,21 @@ prerequisite for DataLab's [Intro to SQL for Querying Databases Workshop][sql]
 ([event][spat_event]), and [Spatial SQL with SpatiaLite Workshop][spat_sql]
 ([event][spat_event]).
 
-## Learning Objectives
-
+:::{.callout-note title="Learning Goals" collapse="false"}
 After completing this workshop, you will be able to answer the following
 questions:
 
   * What are the most common data structures people use?
-  
+
   * Which data structures lend themselves to answering different types of
   research questions?
-  
+
   * What is a database?
-  
+
   * What are the differences between relational and noSQL databases?
-  
+
   * What factors impact what type of data store I should use for my research?
+:::
 
 
 [sql]: https://ucdavisdatalab.github.io/workshop_intro_to_sql/
@@ -49,7 +34,7 @@ questions:
 ## Prerequisites
 
 No prerequisites or software required. This workshop is designed for researchers
-with active or planned data collection and storage. 
+with active or planned data collection and storage.
 
 <!-- Add something about bringing data with them? -->
 

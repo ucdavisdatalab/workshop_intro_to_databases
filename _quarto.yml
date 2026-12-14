@@ -1,0 +1,70 @@
+project:
+  type: book
+  render:  # only render index.qmd and .qmd files in chapters/
+    - "index.qmd"
+    - "chapters/*.qmd"
+  execute-dir: project  # working directory is always root of project
+  output-dir: "_build/"
+
+book:
+  # Metadata (fill this in):
+  author:
+    - "Elise Hellwig"
+  title: "An Overview of Databases and Data Storage"
+  description: "Reader for the Introduction to Databases workshop."
+  repo-url: "https://github.com/ucdavisdatalab/workshop_intro_to_databases"
+  repo-branch: main
+  site-url: "https://ucdavisdatalab.github.io/workshop_intro_to_databases"
+  chapters:
+    - "index.qmd"
+    - "chapters/01_considerations.qmd"
+    - "chapters/02_data.qmd"
+    - "chapters/03_data-stores.qmd"
+    - "chapters/04_deciding.qmd"
+  appendices:
+    - "chapters/assessment.qmd"
+
+  # Formatting (be careful about changing these):
+  date: now
+  repo-actions: [issue, source]
+  open-graph: true
+  twitter-card: true
+  favicon: "/images/logos/datalab-logo_square_150x150.png"
+  image: "/images/logos/datalab-logo_opengraph_1200x630.png"
+  image-alt: "The logo of the UC Davis DataLab."
+  sidebar:
+    logo: "/images/logos/datalab-logo-full-color-rgb.png"
+    logo-alt: "The logo of the UC Davis DataLab."
+    logo-href: "https://datalab.ucdavis.edu/"
+  page-footer:
+    right: |
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="License: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg"></a>
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    include-in-header:
+      - text: |
+          <style>
+          .callout.callout-style-default .callout-body {
+            padding: 0 1.5rem 0;
+          }
+          .cell-output-stdout {
+            overflow-y: scroll;
+            max-height: 30rem;
+            margin-bottom: 0.75rem;
+          }
+          #quarto-sidebar a.text-start {
+            margin-top: 1rem;
+            font-weight: bold;
+          }
+          </style>
+  # Uncomment to also generate a PDF:
+  # pdf: default
+
+bibliography: data/references.bib
+
+# Cache computations from each chapter:
+execute:
+  freeze: auto

@@ -1,7 +1,7 @@
 # Choosing the Right Data Store
 
 You've just learned a bunch of information about data structures and data
-stores. Now the challenge is applying that information to your own data. 
+stores. Now the challenge is applying that information to your own data.
 Remember the four factors to consider when deciding on a type of data store:
 
 1. Data Structure
@@ -17,7 +17,7 @@ Remember the four factors to consider when deciding on a type of data store:
 
 While each factor compasses a wide range of considerations, the flow charts
 below can act as a starting point for deciding on the best data store type
-for your research. 
+for your research.
 
 You may find that various parts of your data require different answers to the
 questions in these decision charts. Or, your answers to the questions may change
@@ -30,35 +30,35 @@ project. If you want understand a subject deeply, you need to ask many different
 types of questions about it. And this necessitates storing your data in multiple
 forms.
 
-### 1. Data Structure {-}
+### 1. Data Structure {.unnumbered}
 
 <center>
-![](img/questions.png)
+![](/images/questions.png)
 
 -------------------------------------------------------------------------------
 
-![](img/structure.png)
+![](/images/structure.png)
 </center>
 
-### 2. Data Interaction {-}
+### 2. Data Interaction {.unnumbered}
 
 
 <center>
-![](img/interaction.png)
+![](/images/interaction.png)
 </center>
 
-### 3. Data Management {-}
+### 3. Data Management {.unnumbered}
 
 
 <center>
-![](img/management.png)
+![](/images/management.png)
 </center>
 
-### 4. Computing Resources {-}
+### 4. Computing Resources {.unnumbered}
 
 
 <center>
-![](img/cr.png)
+![](/images/cr.png)
 </center>
 
 ## Additional Resources
@@ -67,7 +67,7 @@ This workshop is just the beginning. If a database seems like a good data store
 for your current (or next) research project, the resources below can help you
 get started.
 
-### General Database Information {-}
+### General Database Information {.unnumbered}
 
 -   [An Overview of Databases and Data Storage Reader][dl_db]
 
@@ -81,7 +81,7 @@ get started.
 
 -   [Introduction to NoSQL][g4gno]
 
-### Learning Query Languages {-}
+### Learning Query Languages {.unnumbered}
 
 -   [Intro to SQL for Querying Databases Reader][dl_sql]
 
@@ -93,22 +93,22 @@ get started.
 
 -   [W3Schools MongoDB Tutorial][w3mongo]
 
-### Campus Database Resources {-}
+### Campus Database Resources {.unnumbered}
 
 -   UC Davis DataLab [Office Hours][oh]:
     - Mondays, 1-2pm via Zoom
     - Tuesdays 1-2pm in person (Shields Library, room 360)
 
--   [Research Data Services][rds], 
+-   [Research Data Services][rds],
     and the [research services librarians][email]
-    
+
 -   [Campus Data Services Catalog][cds]
-    
+
 -   [Research Data Management Topic Guide][rdm]
 
 -   [UC Davis Cloud Services][cloud], includes Amazon Web Services,
     Microsoft Azure, and private cloud services
-    
+
 -   [Research Electronic Data Capture (REDCap)][redcap]
 
 

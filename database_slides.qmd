@@ -1,7 +1,7 @@
 ---
 title: "An Overview of Databases and Data Storage"
 title-slide-attributes:
-  data-background-image: img/datalab-logo-full-color-rgb.png
+  data-background-image: images/logos/datalab-logo-full-color-rgb.png
   data-background-size: 35%
   data-background-position: 5% 2%
 author: "Elise Hellwig"
@@ -40,7 +40,7 @@ names(mpg) = c('mpg', 'cylinders', 'horsepower', 'weight', 'manual', 'origin')
 ```
 
 
-# Introduction {background-image="img/slides/trail.png"
+# Introduction {background-image="images/slides/trail.png"
                 background-size="60%"
                 background-opacity="0.5"}
 
@@ -57,7 +57,7 @@ to know. Raise your hand if:
 :::
 
 
-## Research Computing Workshops {background-image="img/slides/trail.png"
+## Research Computing Workshops {background-image="images/slides/trail.png"
                         background-size="8%" background-opacity="0.9"
                         background-position="97% 97%"}
 
@@ -75,7 +75,7 @@ to know. Raise your hand if:
 :::
 
 <br>
-![](img/slides/datalab-logo-full-color-rgb.png){width="70%" fig-align="center"}
+![](images/logos/datalab-logo-full-color-rgb.png){width="70%" fig-align="center"}
 
 
 
@@ -93,11 +93,11 @@ next step.
 
 :::
 
-## Data Storage Considerations {background-image="img/slides/trail.png"
+## Data Storage Considerations {background-image="images/slides/trail.png"
                 background-size="8%" background-opacity="0.9"
                 background-position="97% 97%"}
                 
-![](img/data_store_factors.png){width="70%" fig-align="center"}
+![](images/data_store_factors.png){width="70%" fig-align="center"}
 
 :::{.notes}
 Data store -> method of storing your data.
@@ -123,7 +123,7 @@ databases are a type data store but not the only type
 :::
 
 
-## Road Map{background-image="img/slides/trail.png" background-size="40%"
+## Road Map{background-image="images/slides/trail.png" background-size="40%"
             background-opacity="0.9" background-position="80% 30%"}
 
 ::: {style="font-size: 90%;"}
@@ -141,7 +141,7 @@ databases are a type data store but not the only type
 
 :::
 
-### Credits {background-image="img/slides/trail.png"
+### Credits {background-image="images/slides/trail.png"
                     background-size="8%" background-opacity="0.9"
                     background-position="97% 97%"}
 ::: {style="font-size: 70%;"}
@@ -195,7 +195,7 @@ Further Reading: [By Icon Lauk from the Noun Project][fr], CC BY 3.0
 [htd]: https://commons.wikimedia.org/w/index.php?curid=47382021
 [fr]: https://commons.wikimedia.org/w/index.php?curid=109499378
 
-# Data{background-image="img/slides/Noun_Data.png" background-size="95%"
+# Data{background-image="images/slides/Noun_Data.png" background-size="95%"
       background-opacity="0.1"}
       
 
@@ -212,7 +212,7 @@ Further Reading: [By Icon Lauk from the Noun Project][fr], CC BY 3.0
 :::
 
 
-## What is data?{background-image="img/slides/Noun_Data.png"
+## What is data?{background-image="images/slides/Noun_Data.png"
                 background-size="8%" background-position="97% 97%"}
 
 <br>
@@ -236,7 +236,7 @@ That form could be:
 
 ::: {.column width="40%"}
 
-![](img/cuniform.jpg){width="65%"}
+![](images/cuniform.jpg){width="65%"}
 
 
 :::
@@ -257,7 +257,7 @@ So how to we categorize our data?
 :::
 
 
-## Data Types{background-image="img/slides/Noun_Data.png"
+## Data Types{background-image="images/slides/Noun_Data.png"
               background-size="8%" background-position="97% 97%"}
 
 Data type tells your computer what types of operations make sense.
@@ -280,7 +280,7 @@ Data type tells your computer what types of operations make sense.
 
 :::
 
-## Data Structures{background-image="img/slides/Noun_Data.png"
+## Data Structures{background-image="images/slides/Noun_Data.png"
                   background-size="8%" background-position="97% 97%"}
                   
 <br>
@@ -308,14 +308,14 @@ Question → Data structure
 
 :::
 
-## Data Structures{background-image="img/slides/Noun_Data.png"
+## Data Structures{background-image="images/slides/Noun_Data.png"
                   background-size="8%" background-position="97% 97%"}
                   
 ::: {style="font-size: 180%;"}
--   Tabular/columnar ![](img/slides/tabular.png){width="7%"}
--   Tree ![](img/slides/tree.svg){width="10%"}
--   Graph ![](img/slides/network.png){width="10%"}
--   Relational ![](img/slides/categories.png){width="10%"}
+-   Tabular/columnar ![](images/slides/tabular.png){width="7%"}
+-   Tree ![](images/slides/tree.svg){width="10%"}
+-   Graph ![](images/slides/network.png){width="10%"}
+-   Relational ![](images/slides/categories.png){width="10%"}
 :::
 
 :::{.notes}
@@ -325,7 +325,7 @@ Question → Data structure
 -   if you don't see yours feel free to ask about it
 
 :::
-## Tabular Data{background-image="img/slides/tabular.png"
+## Tabular Data{background-image="images/slides/tabular.png"
                 background-size="6%" background-opacity="0.8"
                 background-position="39% 9%"}
 
@@ -352,7 +352,7 @@ kbl(mpg, caption = mpg_cap) |>
 -   sorting is easy, relationships not explicit
 :::
 
-### Tabular Data Research Questions{background-image="img/slides/tabular.png"
+### Tabular Data Research Questions{background-image="images/slides/tabular.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
@@ -372,7 +372,7 @@ kbl(mpg, caption = mpg_cap) |>
 
 :::
 
-### `mtcars` Tabular Questions{background-image="img/slides/tabular.png"
+### `mtcars` Tabular Questions{background-image="images/slides/tabular.png"
                                     background-size="6%"
                                     background-opacity="0.8"
                                     background-position="58% 9%"}
@@ -392,13 +392,13 @@ kbl(mpg) |>
 
 :::
 
-## Tree Data{background-image="img/slides/tree.svg"
+## Tree Data{background-image="images/slides/tree.svg"
              background-size="7%" background-opacity="0.8"
              background-position="31% 7%"}
 
 <br>
 
-![](img/House_of_Tudor.png)
+![](images/House_of_Tudor.png)
 
 :::{.notes}
 -   organized around relationships (nested)
@@ -407,11 +407,11 @@ kbl(mpg) |>
 
 :::
 
-### Tree Structure{background-image="img/slides/tree.svg"
+### Tree Structure{background-image="images/slides/tree.svg"
                   background-size="8%" background-opacity="0.8"
                   background-position="97% 97%"}
 
-![](img/tree_data.png){width="130%" fig-align="center"}
+![](images/tree_data.png){width="130%" fig-align="center"}
 
 :::{.notes}
 -   root is the center, distance defines place
@@ -420,7 +420,7 @@ kbl(mpg) |>
 :::
 
 
-### Tree Data Research Questions{background-image="img/slides/tree.svg"
+### Tree Data Research Questions{background-image="images/slides/tree.svg"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
@@ -442,12 +442,12 @@ kbl(mpg) |>
 :::
 
 
-### `mtcars` Tree Questions {background-image="img/slides/tree.svg"
+### `mtcars` Tree Questions {background-image="images/slides/tree.svg"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
-![](img/mpg_tree_data.png)
+![](images/mpg_tree_data.png)
 
 :::{.notes}
 -   needed to parse manufacturers from names
@@ -455,12 +455,12 @@ kbl(mpg) |>
 -   which manufacturer did most models
 :::
 
-## Graph Data{background-image="img/slides/network.png"
+## Graph Data{background-image="images/slides/network.png"
              background-size="6%" background-opacity="0.8"
              background-position="36% 7%"}
 
 
-![](img/slides/SocialNetworkAnalysis.png){width="120%" fig-align="center"}
+![](images/slides/SocialNetworkAnalysis.png){width="120%" fig-align="center"}
 
 :::{.notes}
 -   organized around relationships
@@ -469,14 +469,14 @@ kbl(mpg) |>
 
 :::
 
-### Graph Data {background-image="img/slides/network.png"
+### Graph Data {background-image="images/slides/network.png"
                 background-size="8%"
                 background-opacity="0.8"
                 background-position="97% 97%"}
 <br>
 
 
-[](img/graph_data.png){width="75%" fig-align="center"}
+[](images/graph_data.png){width="75%" fig-align="center"}
 
 
 :::{.notes}
@@ -486,7 +486,7 @@ kbl(mpg) |>
 
 :::
 
-### Graph Data Research Questions {background-image="img/slides/network.png"
+### Graph Data Research Questions {background-image="images/slides/network.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
@@ -506,12 +506,12 @@ kbl(mpg) |>
 
 :::
 
-### Abraham Lincoln Graph Data {background-image="img/slides/network.png"
+### Abraham Lincoln Graph Data {background-image="images/slides/network.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
-![](img/abraham_lincoln.png){fig-align="center"}
+![](images/abraham_lincoln.png){fig-align="center"}
 
 :::{.notes}
 -   mtcars is not graph structured, won't even try to reformat it
@@ -522,13 +522,13 @@ kbl(mpg) |>
 :::
 
 
-## Relational Data{background-image="img/slides/categories.png"
+## Relational Data{background-image="images/slides/categories.png"
                    background-size="7%" background-opacity="0.8"
                    background-position="44% 6%"}
                 
 <br>
 
-![](img/student_characteristics.png){width="140%" fig-align="center"}
+![](images/student_characteristics.png){width="140%" fig-align="center"}
 
 <br>
 
@@ -541,7 +541,7 @@ kbl(mpg) |>
 -   often used with other types of data (ex tabular)
 :::
 
-### Relational Data Research Questions {background-image="img/slides/categories.png"
+### Relational Data Research Questions {background-image="images/slides/categories.png"
                                      background-size="8%"
                                      background-opacity="0.8"
                                      background-position="97% 97%"}
@@ -562,13 +562,13 @@ kbl(mpg) |>
 
 :::
 
-### `mtcars` Relational Questions {background-image="img/slides/categories.png"
+### `mtcars` Relational Questions {background-image="images/slides/categories.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
 
-![](img/mpg_relate_data.png){width="100%" fig-align="center"}
+![](images/mpg_relate_data.png){width="100%" fig-align="center"}
 
 :::{.notes}
 -   not really any questions this structure is useful to use to ask
@@ -578,7 +578,7 @@ kbl(mpg) |>
 :::
 
 
-# Data Stores {background-image="img/slides/data-store.png" 
+# Data Stores {background-image="images/slides/data-store.png" 
                background-size="60%"
                background-opacity="0.1"}
 
@@ -599,7 +599,7 @@ kbl(mpg) |>
 
 :::
 
-## Data Store Definitions {background-image="img/slides/data-store.png"
+## Data Store Definitions {background-image="images/slides/data-store.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
@@ -628,7 +628,7 @@ interact with the computer via icons, buttons, and windows.
 
 :::
 
-## Database Definitions {background-image="img/slides/data-store.png"
+## Database Definitions {background-image="images/slides/data-store.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
@@ -660,13 +660,13 @@ interface
 
 :::
 
-## Types of Data Stores {background-image="img/slides/data-store.png"
+## Types of Data Stores {background-image="images/slides/data-store.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
 
-![](img/data_stores.png){width="100%" fig-align="center"}
+![](images/data_stores.png){width="100%" fig-align="center"}
 
 
 :::{.notes}
@@ -682,11 +682,11 @@ interface
 
 :::
 
-# Spreadsheet Software{background-image="img/slides/spreadsheet.png" 
+# Spreadsheet Software{background-image="images/slides/spreadsheet.png" 
                background-size="60%"
                background-opacity="0.2"}
 
-## Spreadsheet Software{background-image="img/slides/spreadsheet.png"
+## Spreadsheet Software{background-image="images/slides/spreadsheet.png"
                 background-size="8%"
                 background-opacity="0.8"
                 background-position="97% 97%"}
@@ -730,7 +730,7 @@ interface
 -   Easy to introduce typos or errors
 -   May cause a lot of data duplication
 -->
-## Spreadsheet Data{background-image="img/slides/spreadsheet.png"
+## Spreadsheet Data{background-image="images/slides/spreadsheet.png"
                     background-size="6%"
                     background-opacity="0.8"
                     background-position="48% 6%"}
@@ -769,7 +769,7 @@ kbl(dh, caption=dh_cap) |>
 
 :::
 
-## Example Spreadsheet Software{background-image="img/slides/spreadsheet.png"
+## Example Spreadsheet Software{background-image="images/slides/spreadsheet.png"
                                 background-size="8%"
                                 background-opacity="0.8"
                                 background-position="97% 97%"}
@@ -793,7 +793,7 @@ kbl(dh, caption=dh_cap) |>
 :::
 
 
-# Relational Database Management Systems (RDBMS) {background-image="img/slides/database.png" 
+# Relational Database Management Systems (RDBMS) {background-image="images/slides/database.png" 
                        background-size="60%"
                        background-opacity="0.2"}
 
@@ -804,7 +804,7 @@ kbl(dh, caption=dh_cap) |>
 :::
 
 
-## RDBMSs{background-image="img/slides/database.png"
+## RDBMSs{background-image="images/slides/database.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
@@ -847,14 +847,14 @@ kbl(dh, caption=dh_cap) |>
 :::
 
 
-## Relational Keys{background-image="img/slides/database.png"
+## Relational Keys{background-image="images/slides/database.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
 
 Pair of columns with the same values
 
-![](img/slides/linked_tables.png)
+![](images/slides/linked_tables.png)
 
 :::{.notes}
 -   databases store connected data
@@ -866,12 +866,12 @@ Pair of columns with the same values
 :::
 
 
-## IMDb Entity Relationship Diagram {background-image="img/slides/database.png"
+## IMDb Entity Relationship Diagram {background-image="images/slides/database.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
 
-![](img/imdb_ERD.png)
+![](images/imdb_ERD.png)
 
 :::{.notes}
 -   visual representation of entire rdb with links drawn between key pairs
@@ -879,7 +879,7 @@ Pair of columns with the same values
 -   3 types of relationships
 :::
 
-## Why use an RDBMS? {background-image="img/slides/database.png"
+## Why use an RDBMS? {background-image="images/slides/database.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
@@ -910,7 +910,7 @@ Pair of columns with the same values
 :::
 
 
-## Example RDBMS Software {background-image="img/slides/database.png"
+## Example RDBMS Software {background-image="images/slides/database.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
@@ -927,7 +927,7 @@ kbl(sql, col.names=sql_cols)
 ```
 :::
 
-# NoSQL Management Systems{background-image="img/slides/nosql.png" 
+# NoSQL Management Systems{background-image="images/slides/nosql.png" 
                        background-size="60%"
                        background-opacity="0.3"}
                        
@@ -938,7 +938,7 @@ kbl(sql, col.names=sql_cols)
 
 :::
 
-## NoSQL Databases{background-image="img/slides/nosql.png"
+## NoSQL Databases{background-image="images/slides/nosql.png"
                                 background-size="8%"
                                 background-opacity="0.8"
                                 background-position="97% 97%"}
@@ -975,7 +975,7 @@ kbl(sql, col.names=sql_cols)
 :::
 
 
-## Why Use NoSQL Databases?{background-image="img/slides/nosql.png"
+## Why Use NoSQL Databases?{background-image="images/slides/nosql.png"
                                 background-size="8%"
                                 background-opacity="0.8"
                                 background-position="97% 97%"}
@@ -1002,7 +1002,7 @@ kbl(sql, col.names=sql_cols)
 
 
 
-## Example NoSQL Software{background-image="img/slides/nosql.png"
+## Example NoSQL Software{background-image="images/slides/nosql.png"
                                 background-size="8%"
                                 background-opacity="0.8"
                                 background-position="97% 97%"}
@@ -1031,70 +1031,70 @@ kbl(nosql, col.names=nosql_cols)
 :::
 
 
-# How to Decide? {background-image="img/slides/lightbulb.png" 
+# How to Decide? {background-image="images/slides/lightbulb.png" 
                        background-size="60%"
                        background-opacity="0.1"}
 
 <br>
 
 
-## {background-image="img/slides/lightbulb.png" background-size="8%"
+## {background-image="images/slides/lightbulb.png" background-size="8%"
     background-opacity="0.8" background-position="97% 97%"}
 
-![](img/data_store_factors.png){width="80%" fig-align="center"}
+![](images/data_store_factors.png){width="80%" fig-align="center"}
 
 :::{.notes}
 we will use spreadsheet software as a proxy for flat file + gui
 :::
 
-## {background-image="img/slides/lightbulb.png"
+## {background-image="images/slides/lightbulb.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
-![](img/slides/questions.png){fig-align="center"}
+![](images/slides/questions.png){fig-align="center"}
 
 
 
-## Data Structure Decision{background-image="img/slides/lightbulb.png"
+## Data Structure Decision{background-image="images/slides/lightbulb.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
-![](img/slides/structure.png){fig-align="center"}
+![](images/slides/structure.png){fig-align="center"}
 
 
-## Data Interaction Decision{background-image="img/slides/lightbulb.png"
+## Data Interaction Decision{background-image="images/slides/lightbulb.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
-![](img/slides/interaction.png){fig-align="center"}
+![](images/slides/interaction.png){fig-align="center"}
 
 
 
 
-## Data Management Decision{background-image="img/slides/lightbulb.png"
+## Data Management Decision{background-image="images/slides/lightbulb.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
 
-![](img/slides/management.png){width="80%" fig-align="center"}
+![](images/slides/management.png){width="80%" fig-align="center"}
 
 
 :::{.notes}
 Every project is a group project (with your past self)
 :::
 
-## Computing Resources Decision{background-image="img/slides/lightbulb.png"
+## Computing Resources Decision{background-image="images/slides/lightbulb.png"
                                     background-size="8%"
                                     background-opacity="0.8"
                                     background-position="97% 97%"}
 
-![](img/slides/cr.png){fig-align="center"}
+![](images/slides/cr.png){fig-align="center"}
 
-## {background-image="img/slides/lightbulb.png"
+## {background-image="images/slides/lightbulb.png"
                                 background-size="40%"
                                 background-opacity="0.8"
                                 background-position="80% 50%"}
@@ -1103,11 +1103,11 @@ Every project is a group project (with your past self)
 **Q & A**
 :::
 
-## Additional Resources {background-image="img/slides/book.png" 
+## Additional Resources {background-image="images/slides/book.png" 
                          background-size="60%"
                          background-opacity="0.3"} 
 
-### General Database Information {background-image="img/slides/book.png"
+### General Database Information {background-image="images/slides/book.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
@@ -1119,7 +1119,7 @@ Every project is a group project (with your past self)
 -   [[NoSQL Explained]{.underline}][nosql]
 -   [[Introduction to NoSQL]{.underline}][g4gno]
 
-### Learning Query Languages {background-image="img/slides/book.png"
+### Learning Query Languages {background-image="images/slides/book.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
@@ -1130,7 +1130,7 @@ Every project is a group project (with your past self)
 -   [[W3Schools PostgreSQL Tutorial]{.underline}][w3post]
 -   [[W3Schools MongoDB Tutorial]{.underline}][w3mongo]
 
-### Campus Database Resources {background-image="img/slides/book.png"
+### Campus Database Resources {background-image="images/slides/book.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}
@@ -1153,7 +1153,7 @@ Every project is a group project (with your past self)
 -   [[Research Electronic Data Capture (REDCap)]{.underline}][redcap]
 
 :::
-## References {background-image="img/slides/book.png"
+## References {background-image="images/slides/book.png"
                                 background-size="8%"
                                 background-opacity="0.9"
                                 background-position="97% 97%"}

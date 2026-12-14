@@ -10,12 +10,12 @@
 Information becomes data when it takes on a structure.
 
 some data has a structure that is inherent to the information
-Data is actionable, either by humans or by computers by putting it in some sort 
-of structure (including natural language: syntax and grammar), text isn't 
+Data is actionable, either by humans or by computers by putting it in some sort
+of structure (including natural language: syntax and grammar), text isn't
 unstructured it just hasn't been restructured to make it actionable
 
 two structures; inherent structure and structure we impose on the data
-The process of (re)structuring data is at least as important as the analysis 
+The process of (re)structuring data is at least as important as the analysis
 we do afterward.
 
 Things inform your data structure: inherent structure in data, and the question
@@ -99,15 +99,17 @@ represent your data using multiple structures. Because data structure has such
 a large impact on how you interact with your data, the structure you choose is
 just as important as the analysis you do afterward.
 
-### Columnar/Tabular {-}
+### Columnar/Tabular {.unnumbered}
 
-```{r format_cars, echo=FALSE}
+```{r}
+#| label: format_cars
+#| echo: false
 
 makers = c('Mazda', 'Merc', 'Toyota', 'Ferarri', 'Lincoln', 'Chrysler', 'Dodge')
 origins = c(rep('Japan', 2), rep('Europe', 7), rep('Japan', 2), rep('USA', 3))
 
 
-maker_ids = sapply(makers, grep, rownames(mtcars)) |> 
+maker_ids = sapply(makers, grep, rownames(mtcars)) |>
   unlist(use.names=FALSE) |>
   unique()
 
@@ -127,7 +129,7 @@ common, especially in the sciences. Many researchers, regardless of field store
 at least some of their data in tabular form. Tables work well when all of the
 objects in your study can be summarized with the same set of characteristics.
 Many study designs require this, which is one of the reasons why tabular data
-is so common. 
+is so common.
 
 The table below contains data from the US magazine *Motor Trend* in 1974
 [@mt_cars]. In the table below, each row is an observation of a car model released
@@ -137,14 +139,15 @@ of cylinders in the engine.
 
 -------------------------------------------------------------------------------
 
-```{r, echo=FALSE}
+```{r}
+#| echo: false
 
 library(kableExtra)
 
 mpg_cap = paste("A subset of the `mtcars` data set, containing information",
                 "about 32 cars from the 1974 *Motor Trend* Magazine.")
 
-kbl(mpg, caption = mpg_cap) 
+kbl(mpg, caption = mpg_cap)
 
 ```
 
@@ -161,7 +164,7 @@ relative fuel efficiency of cars from different parts of the world or if there
 is any relationship between a car's weight and its horsepower. The tabular data
 structure also makes sorting observations very easy.
 
-#### Example Research Questions {-}
+#### Example Research Questions {.unnumbered}
 
 **General Research Questions**
 
@@ -178,7 +181,7 @@ structure also makes sorting observations very easy.
 -   Are there compounds present in blood we can use to detect rabies in urban
     wildlife?
 
-### Trees {-}
+### Trees {.unnumbered}
 
 Trees are another commonly used data structure. Tree structured data explicitly
 capture hierarchical relationships between entities. Trees are made of up nodes
@@ -192,7 +195,7 @@ referred to as document structured data because of this.
 *Figure 3.1. An generic example of tree structured data. Intersections are
 labeled as nodes and the nodes are connected with edges.*
 
-<center>![](img/tree_data.png){width="50%"}</center>
+<center>![](/images/tree_data.png){width="50%"}</center>
 
 In general, tree data facilitates asking questions about particular subsets of
 the data. For example, you might want to know how closely two entities are
@@ -208,10 +211,10 @@ generation, and who was the last member of the dynasty (James I of England).
 Questions like what was the average age at death for the Tudors would be harder
 to answer.
 
-*Figure 2.2. Family tree of the principal members of the house of Tudor in 
+*Figure 2.2. Family tree of the principal members of the house of Tudor in
 England. Red indicates monarch of England. Blue indicates monarch of Scotland.*
 
-![](img/House_of_Tudor.png)
+![](/images/House_of_Tudor.png)
 
 We can also represent the car fuel efficiency data with a tree data structure.
 This makes it much harder to answer some of the questions mentioned in the
@@ -221,10 +224,10 @@ and how many different models came out of Japan during that time period.
 
 
 *Figure 3.3. A tree representation of the subset of the `mtcars` data set
-displayed in Table 3.1.* 
-![](img/mpg_tree_data.png)
+displayed in Table 3.1.*
+![](/images/mpg_tree_data.png)
 
-#### Example Research Questions {-}
+#### Example Research Questions {.unnumbered}
 
 **General Research Questions**
 
@@ -238,7 +241,7 @@ displayed in Table 3.1.*
 -   How many species of dinosaurs were there and are there any alive today?
 -   Which journals published the most articles mentioning AI this year?
 
-### Graphs {-}
+### Graphs {.unnumbered}
 
 Graph data, also called network data, is similar to tree data in many ways. It
 also explicitly captures information about relationships between entities using
@@ -252,7 +255,7 @@ and undirected graph. The directed graph has arrows connecting the nodes, while
 the undirected graph simply has lines.*
 
 <center>
-![](img/graph_data.png){width="75%"}
+![](/images/graph_data.png){width="75%"}
 </center>
 
 
@@ -260,14 +263,14 @@ Graph structured data tends to be more common in the social sciences and
 humanities. A common example of a graph in popular culture is a social
 network. Transportation data, like roads and flight paths, also lend themselves
 to the graph structure. In the digital world, we can use graphs to map out the
-link connections between Wikipedia pages, as seen below with Abraham Lincoln 
+link connections between Wikipedia pages, as seen below with Abraham Lincoln
 [@wqs].
 
 *Figure 3.5. A graph of relationships between Abraham Lincoln's Wikipedia page
-and other pages linked to it. Each linkage contains a label describing the 
+and other pages linked to it. Each linkage contains a label describing the
 relationship between the two pages*
 
-![](img/abraham_lincoln.png)
+![](/images/abraham_lincoln.png)
 
 Graphs make it easy to ask questions about connectivity. For example we might
 want to know how many flight connections we will need to make between Honolulu,
@@ -277,7 +280,7 @@ of the graph are the most connected and which are the least connected.
 
  <!--
  https://ucdavisdatalab.github.io/workshop_network_viz/index.html
- - Characteristics of the nodes 
+ - Characteristics of the nodes
  - questions you can ask about the edges
  - network as a whole
     - structure of the network
@@ -287,7 +290,7 @@ of the graph are the most connected and which are the least connected.
 multiple networks of the same data/situation
 -->
 
-#### Example Research Questions {-}
+#### Example Research Questions {.unnumbered}
 
 **General Research Questions**
 
@@ -303,20 +306,20 @@ multiple networks of the same data/situation
     relieve highway congestion?
 -   Which jobs in a hospital will most likely expose you to COVID?
 
-### Relational Data {-}
+### Relational Data {.unnumbered}
 
 In relational data, also called category or group membership data, the
 organizing principle is group membership. Each group in the data structure
 has a list of members. Those members can then be linked to members of other
-groups. For example, Alice is a member of the group "Students". She is 
-linked to Davis in the "Hometown" group, indicating she is from Davis. She 
+groups. For example, Alice is a member of the group "Students". She is
+linked to Davis in the "Hometown" group, indicating she is from Davis. She
 is also linked to Cell Biology in the "Majors" group and Club de Español and
-PreMed Mentorship in the "Clubs" group. 
+PreMed Mentorship in the "Clubs" group.
 
-*Figure 3.6. A relational diagram of characteristics of fictional first year 
+*Figure 3.6. A relational diagram of characteristics of fictional first year
 students at UC Davis.*
 
-![](img/student_characteristics.png){width="140%"}
+![](/images/student_characteristics.png){width="140%"}
 </center>
 
 This data structure has some similarities to graph and tree data. Both tree data
@@ -328,24 +331,24 @@ data, relationship connections link entities in relational data. However, those
 entities are also nested in groups, something that isn't captured in graph data.
 Additionally, neither graph nor tree data allows entities to appear multiple
 times in a data set. However, that is exactly what you see in Figure 3.6. Alice
-and Casey are members of both the "Students" group and the "Club Leadership" 
+and Casey are members of both the "Students" group and the "Club Leadership"
 group. This helps capture the multifaceted-ness of some entities, like people!
 
-Like we did in the Tree Data section, we can structure the `mtcars` fuel 
-efficiency data set in a relational diagram. This doesn't give us much more 
-more information than we had with previous structures. In fact, there is a lot 
+Like we did in the Tree Data section, we can structure the `mtcars` fuel
+efficiency data set in a relational diagram. This doesn't give us much more
+more information than we had with previous structures. In fact, there is a lot
 of information we had to leave out because it couldn't be captured in the
-relational structure. Specifically, the relational structure does not handle 
+relational structure. Specifically, the relational structure does not handle
 numeric data well. Because of this, researchers often combine relational data
 with other data structures in practice.
 
 *Figure 3.7. A relational representation of the subset of the `mtcars` data set
 displayed in Table 3.1.*
 
-<center>![](img/mpg_relate_data.png){width="100%"}</center>
+<center>![](/images/mpg_relate_data.png){width="100%"}</center>
 
 
-#### Example Research Questions {-}
+#### Example Research Questions {.unnumbered}
 
 **General Research Questions**
 
@@ -355,7 +358,7 @@ displayed in Table 3.1.*
 
 **Topic Specific Examples**
 
--   Which US state has the most government agencies related to health and 
+-   Which US state has the most government agencies related to health and
     medical care?
--   Do students majoring in Environmental Science and Management tend to join 
+-   Do students majoring in Environmental Science and Management tend to join
     student groups related to outdoor recreation?
