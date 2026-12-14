@@ -10,7 +10,7 @@ access to.
 
 
 ![Diagram outlining four factors to consider when choosing a data
-store.](/images/data_store_factors.png){#fig-factors width="80%" fig-align="center"}
+store.](/images/data_store_factors.png){#fig-factors width="80%" fig-align="center" fig-alt="Four ovals labeled 1. Data Structure, 2. Data Interaction, 3. Data Management, and 4. Computing Resources, each with an arrow pointing to a central box labeled Data Store."}
 
 
 ## Data Structure

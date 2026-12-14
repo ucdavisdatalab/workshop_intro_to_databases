@@ -32,26 +32,26 @@ forms.
 
 ### 1. Data Structure {.unnumbered}
 
-![](/images/questions.png){fig-align="center"}
+![](/images/questions.png){fig-align="center" fig-alt="A diagram under the heading I am interested in questions about, matching question types to data structures. Tabular: trends in values, center or spread of values, comparisons between two columns. Tree: text or directory searching, identity of elements in a subtree. Graph: number or length of edges between nodes, direction or volume of flow, number of paths between two nodes, parts that are most or least connected. Relational: largest or smallest groups, co-occurring memberships, group memberships by entity."}
 
 -------------------------------------------------------------------------------
 
-![](/images/structure.png){fig-align="center"}
+![](/images/structure.png){fig-align="center" fig-alt="A flow chart. If my data set has a tabular structure and has many duplicated values, use an RDBMS. If it is tabular without many duplicated values, use a spreadsheet application. If it is not tabular, use a NoSQL management system."}
 
 ### 2. Data Interaction {.unnumbered}
 
 
-![](/images/interaction.png){fig-align="center"}
+![](/images/interaction.png){fig-align="center" fig-alt="A flow chart. If I need to combine data from multiple sources, or I need to reformat and manipulate my data regularly, use an RDBMS or a NoSQL management system. If not, use a flat file with a GUI."}
 
 ### 3. Data Management {.unnumbered}
 
 
-![](/images/management.png){fig-align="center"}
+![](/images/management.png){fig-align="center" fig-alt="A flow chart. If I spend a lot of time on quality control, multiple people access my data at the same time, or my data is updated regularly or by hand, use an RDBMS or a NoSQL management system. If not, use a flat file with a GUI."}
 
 ### 4. Computing Resources {.unnumbered}
 
 
-![](/images/cr.png){fig-align="center"}
+![](/images/cr.png){fig-align="center" fig-alt="A flow chart. If my data is too big to use standard applications, use an RDBMS or a NoSQL management system. If not, use a flat file with a GUI."}
 
 ## Additional Resources
 

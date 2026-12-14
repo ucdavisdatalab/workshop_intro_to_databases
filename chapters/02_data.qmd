@@ -192,7 +192,7 @@ sections and subsections of a document. In fact, tree data is sometimes
 referred to as document structured data because of this.
 
 ![A generic example of tree structured data. Intersections are
-labeled as nodes and the nodes are connected with edges.](/images/tree_data.png){#fig-tree width="50%" fig-align="center"}
+labeled as nodes and the nodes are connected with edges.](/images/tree_data.png){#fig-tree width="50%" fig-align="center" fig-alt="A tree diagram with a root node at the top branching down through several levels of circular nodes. Labels point out that nodes are also called vertices and that the lines between them are edges."}
 
 In general, tree data facilitates asking questions about particular subsets of
 the data. For example, you might want to know how closely two entities are
@@ -209,7 +209,7 @@ Questions like what was the average age at death for the Tudors would be harder
 to answer.
 
 ![Family tree of the principal members of the house of Tudor in
-England. Red indicates monarch of England. Blue indicates monarch of Scotland.](/images/House_of_Tudor.png){#fig-tudor}
+England. Red indicates monarch of England. Blue indicates monarch of Scotland.](/images/House_of_Tudor.png){#fig-tudor fig-alt="A family tree of portraits starting with Henry VII and Elizabeth of York, branching down through Henry VIII and his six wives, Mary I, Elizabeth I, Edward VI, the Scottish line through Mary, Queen of Scots, and ending with James VI of Scotland and I of England."}
 
 We can also represent the car fuel efficiency data with a tree data structure.
 This makes it much harder to answer some of the questions mentioned in the
@@ -219,7 +219,7 @@ and how many different models came out of Japan during that time period.
 
 
 ![A tree representation of the subset of the `mtcars` data set
-displayed in @tbl-mpg.](/images/mpg_tree_data.png){#fig-mpg-tree}
+displayed in @tbl-mpg.](/images/mpg_tree_data.png){#fig-mpg-tree fig-alt="A tree with Cars Released in 1973-74 at the root, branching to the regions Europe, USA, and Japan, then to automakers (Mercedes-Benz; Lincoln, Chrysler, Dodge; Mazda, Toyota), then to individual car models listing mpg, cylinders, horsepower, and weight."}
 
 #### Example Research Questions {.unnumbered}
 
@@ -246,7 +246,7 @@ not have to be consistent throughout the graph.
 
 ![Two examples of generic graph data, one a directed graph and one
 and undirected graph. The directed graph has arrows connecting the nodes, while
-the undirected graph simply has lines.](/images/graph_data.png){#fig-graph width="75%" fig-align="center"}
+the undirected graph simply has lines.](/images/graph_data.png){#fig-graph width="75%" fig-align="center" fig-alt="Two network diagrams of the same seven nodes. In the directed graph on the left the nodes are connected by arrows, some pointing both ways. In the undirected graph on the right the nodes are connected by plain lines."}
 
 
 Graph structured data tends to be more common in the social sciences and
@@ -258,7 +258,7 @@ link connections between Wikipedia pages, as seen below with Abraham Lincoln
 
 ![A graph of relationships between Abraham Lincoln's Wikipedia page
 and other pages linked to it. Each linkage contains a label describing the
-relationship between the two pages.](/images/abraham_lincoln.png){#fig-lincoln}
+relationship between the two pages.](/images/abraham_lincoln.png){#fig-lincoln fig-alt="A network centered on Abraham Lincoln, with labeled arrows to linked Wikidata items such as his spouse Mary Todd Lincoln, his father Thomas Lincoln, his killer John Wilkes Booth, the Gettysburg Address, his place of burial Lincoln Tomb, and the top hat he wears. Several of those items link onward to further items."}
 
 Graphs make it easy to ask questions about connectivity. For example we might
 want to know how many flight connections we will need to make between Honolulu,
@@ -305,7 +305,7 @@ is also linked to Cell Biology in the "Majors" group and Club de Español and
 PreMed Mentorship in the "Clubs" group.
 
 ![A relational diagram of characteristics of fictional first year
-students at UC Davis.](/images/student_characteristics.png){#fig-students}
+students at UC Davis.](/images/student_characteristics.png){#fig-students fig-alt="Linked tables for State, County, Hometown, Students, Majors, Colleges, Clubs, and Club Leadership. Lines connect entries across tables, for example linking the students Alice, Bob, and Casey to hometowns, majors, and clubs. Alice and Casey also appear in the Club Leadership table."}
 
 This data structure has some similarities to graph and tree data. Both tree data
 and relational data share some level of nestedness in their data structure.
@@ -328,7 +328,7 @@ numeric data well. Because of this, researchers often combine relational data
 with other data structures in practice.
 
 ![A relational representation of the subset of the `mtcars` data set
-displayed in @tbl-mpg.](/images/mpg_relate_data.png){#fig-mpg-relate fig-align="center"}
+displayed in @tbl-mpg.](/images/mpg_relate_data.png){#fig-mpg-relate fig-align="center" fig-alt="Linked tables for Transmission, Cylinders, Cars, Automaker, and Region. Lines connect each car model to its transmission type, number of cylinders, and automaker, and each automaker to the region USA, Europe, or Japan."}
 
 
 #### Example Research Questions {.unnumbered}
